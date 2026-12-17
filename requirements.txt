@@ -1,5 +1,9 @@
-streamlit
 PyMuPDF
-edge-tts
-requests
+edge-tts>=7.0.0
 google-generativeai>=0.8.0
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+markdown
+Pillow
+google-genai
